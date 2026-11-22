@@ -18,20 +18,20 @@ export default function FoodCards ({
     onAdd,
 }:FoodCardsProps){
     return(
-    <View className="mb-5 w-[48%] rounded-2xl bg-orange-50 p-4">
+    <View className="mb-5 w-[48%] rounded-2xl bg-cocoa-100 p-4">
         <Text className="text-center text-6xl" style={{ lineHeight: 76 }}>
             {emoji}
         </Text>
 
-        <Text className="mt-3 text-lg font-bold">
+        <Text className="mt-3 text-lg font-bold text-cocoa-900">
             {name}
         </Text>
 
-        <Text className="mt-1 font-bold text-orange-500">
+        <Text className="mt-1 font-bold text-cocoa-700">
             R$ {price.toFixed(2)}
         </Text>
-    <TouchableOpacity onPress={onAdd} className="mt-4 items-center rounded-xl bg-orange-500 py-3">
-        <Text className="text-center font-bold text-white">
+    <TouchableOpacity onPress={onAdd} className="mt-4 items-center rounded-xl bg-cocoa-700 py-3">
+        <Text className="text-center font-bold text-cocoa-50">
             Adicionar
         </Text>
     </TouchableOpacity>    
